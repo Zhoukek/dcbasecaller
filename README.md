@@ -377,3 +377,6 @@ basecall-infer \
   --jsonl_gz reads.jsonl.gz \
   --out out.fastq
 ```
+
+
+# PS（By Kexuan）
